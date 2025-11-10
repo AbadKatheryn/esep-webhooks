@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.002.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "EsepWebhook", "EsepWebhook", "{651CC48C-CF80-4063-917E-713090F348D7}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "test", "test", "{C06BD577-AF24-4ABF-A1B7-13CA4E82A8D0}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "EsepWebhook.Tests", "EsepWebhook\test\EsepWebhook.Tests\EsepWebhook.Tests.csproj", "{153C5961-5C84-4FBE-9257-DC0F8121D76F}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{5525D494-78D4-47F1-91BE-228EABFAC91C}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "EsepWebhook", "EsepWebhook\src\EsepWebhook\EsepWebhook.csproj", "{E74D1F11-DEEE-4086-8F25-8A415DC6A63A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{153C5961-5C84-4FBE-9257-DC0F8121D76F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{153C5961-5C84-4FBE-9257-DC0F8121D76F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{153C5961-5C84-4FBE-9257-DC0F8121D76F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{153C5961-5C84-4FBE-9257-DC0F8121D76F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E74D1F11-DEEE-4086-8F25-8A415DC6A63A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E74D1F11-DEEE-4086-8F25-8A415DC6A63A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E74D1F11-DEEE-4086-8F25-8A415DC6A63A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E74D1F11-DEEE-4086-8F25-8A415DC6A63A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{C06BD577-AF24-4ABF-A1B7-13CA4E82A8D0} = {651CC48C-CF80-4063-917E-713090F348D7}
+		{153C5961-5C84-4FBE-9257-DC0F8121D76F} = {C06BD577-AF24-4ABF-A1B7-13CA4E82A8D0}
+		{5525D494-78D4-47F1-91BE-228EABFAC91C} = {651CC48C-CF80-4063-917E-713090F348D7}
+		{E74D1F11-DEEE-4086-8F25-8A415DC6A63A} = {5525D494-78D4-47F1-91BE-228EABFAC91C}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D9E4E6C8-B0F6-463E-9F56-D1C224567370}
+	EndGlobalSection
+EndGlobal
